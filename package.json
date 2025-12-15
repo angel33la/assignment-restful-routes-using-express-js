@@ -1,0 +1,28 @@
+{
+  "name": "assignment-restful-routes-using-express",
+  "version": "1.0.0",
+  "description": "RESTful Routes using Express JS for Advanced Server Side Languages @ Full Sail University",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/angel33la/assignment-restful-routes-using-express-js.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/angel33la/assignment-restful-routes-using-express-js/issues"
+  },
+  "homepage": "https://github.com/angel33la/assignment-restful-routes-using-express-js#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
